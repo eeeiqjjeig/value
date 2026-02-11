@@ -1,0 +1,747 @@
+{
+  "categories": {
+    "Pets": [
+      {
+        "name": "2022 Birthday Cake",
+        "variants": {
+          "Normal": { "Shark": 24.5, "Frost": 0.13 }
+        }
+      },
+      {
+        "name": "African Wild Dog",
+        "variants": {
+          "Mega": { "Shark": 754, "Frost": 4.05 },
+          "Neon": { "Shark": 218, "Frost": 1.17 },
+          "Normal": { "Shark": 63.5, "Frost": 0.34 }
+        }
+      },
+      {
+        "name": "Albino Bat",
+        "variants": {
+          "Mega": { "Shark": 14, "Frost": 0.08 },
+          "Neon": { "Shark": 2.75, "Frost": 0.01 },
+          "Normal": { "Shark": 0.32, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Albino Monkey",
+        "variants": {
+          "Mega": { "Shark": 182, "Frost": 0.98 },
+          "Neon": { "Shark": 50, "Frost": 0.27 },
+          "Normal": { "Shark": 15.5, "Frost": 0.08 }
+        }
+      },
+      {
+        "name": "Alicorn",
+        "variants": {
+          "Mega": { "Shark": 21, "Frost": 0.11 },
+          "Neon": { "Shark": 6, "Frost": 0.03 },
+          "Normal": { "Shark": 0.7, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Alley Cat",
+        "variants": {
+          "Mega": { "Shark": 83, "Frost": 0.45 },
+          "Neon": { "Shark": 20, "Frost": 0.11 },
+          "Normal": { "Shark": 4, "Frost": 0.02 }
+        }
+      },
+      {
+        "name": "Amami Rabbit",
+        "variants": {
+          "Mega": { "Shark": 9, "Frost": 0.05 },
+          "Neon": { "Shark": 2, "Frost": 0.01 },
+          "Normal": { "Shark": 0.2, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Angus Bull",
+        "variants": {
+          "Mega": { "Shark": 14, "Frost": 0.08 },
+          "Neon": { "Shark": 4.25, "Frost": 0.02 },
+          "Normal": { "Shark": 0.45, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Angus Cow",
+        "variants": {
+          "Mega": { "Shark": 3.25, "Frost": 0.02 },
+          "Neon": { "Shark": 1, "Frost": 0.01 },
+          "Normal": { "Shark": 0.05, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Arctic Dusk Dragon",
+        "variants": {
+          "Mega": { "Shark": 86, "Frost": 0.46 },
+          "Neon": { "Shark": 20, "Frost": 0.11 },
+          "Normal": { "Shark": 4, "Frost": 0.02 }
+        }
+      },
+      {
+        "name": "Arctic Fox",
+        "variants": {
+          "Mega": { "Shark": 80, "Frost": 0.43 },
+          "Neon": { "Shark": 21, "Frost": 0.11 },
+          "Normal": { "Shark": 6.5, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Arctic Hare",
+        "variants": {
+          "Mega": { "Shark": 4.5, "Frost": 0.02 },
+          "Neon": { "Shark": 1.15, "Frost": 0.01 },
+          "Normal": { "Shark": 0.06, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Aussie Egg",
+        "variants": {
+          "Normal": { "Shark": 5, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Australian Kelpie",
+        "variants": {
+          "Mega": { "Shark": 4.5, "Frost": 0.02 },
+          "Neon": { "Shark": 1.2, "Frost": 0.01 },
+          "Normal": { "Shark": 0.06, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Aztec Egg",
+        "variants": {
+          "Normal": { "Shark": 0.07, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Balloon Unicorn",
+        "variants": {
+          "Mega": { "Shark": 875, "Frost": 4.7 },
+          "Neon": { "Shark": 229, "Frost": 1.23 },
+          "Normal": { "Shark": 62, "Frost": 0.33 }
+        }
+      },
+      {
+        "name": "Bat",
+        "variants": {
+          "Mega": { "Shark": 5, "Frost": 0.03 },
+          "Neon": { "Shark": 1.25, "Frost": 0.01 },
+          "Normal": { "Shark": 0.07, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Bathtub",
+        "variants": {
+          "Normal": { "Shark": 6, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Bee",
+        "variants": {
+          "Mega": { "Shark": 6, "Frost": 0.03 },
+          "Neon": { "Shark": 1.75, "Frost": 0.01 },
+          "Normal": { "Shark": 0.15, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Black Moon Bear",
+        "variants": {
+          "Mega": { "Shark": 3.5, "Frost": 0.02 },
+          "Neon": { "Shark": 1.15, "Frost": 0.01 },
+          "Normal": { "Shark": 0.06, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Blazing Lion",
+        "variants": {
+          "Mega": { "Shark": 708, "Frost": 3.81 },
+          "Neon": { "Shark": 175, "Frost": 0.94 },
+          "Normal": { "Shark": 48, "Frost": 0.26 }
+        }
+      },
+      {
+        "name": "Blue Jay",
+        "variants": {
+          "Mega": { "Shark": 4, "Frost": 0.02 },
+          "Neon": { "Shark": 1.2, "Frost": 0.01 },
+          "Normal": { "Shark": 0.06, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Border Collie",
+        "variants": {
+          "Mega": { "Shark": 203, "Frost": 1.09 },
+          "Neon": { "Shark": 48.5, "Frost": 0.26 },
+          "Normal": { "Shark": 11.5, "Frost": 0.06 }
+        }
+      },
+      {
+        "name": "Brachiosaurus",
+        "variants": {
+          "Mega": { "Shark": 2.5, "Frost": 0.01 },
+          "Neon": { "Shark": 0.7, "Frost": 0 },
+          "Normal": { "Shark": 0.04, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Brown Bear",
+        "variants": {
+          "Mega": { "Shark": 77, "Frost": 0.41 },
+          "Neon": { "Shark": 18.5, "Frost": 0.1 },
+          "Normal": { "Shark": 4.25, "Frost": 0.02 }
+        }
+      },
+      {
+        "name": "Brown-Chested Pheasant",
+        "variants": {
+          "Mega": { "Shark": 14, "Frost": 0.08 },
+          "Neon": { "Shark": 2.75, "Frost": 0.01 },
+          "Normal": { "Shark": 0.3, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Bunny Carriage",
+        "variants": {
+          "Normal": { "Shark": 5.5, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Bunny Swirl",
+        "variants": {
+          "Mega": { "Shark": 23, "Frost": 0.12 },
+          "Neon": { "Shark": 6, "Frost": 0.03 },
+          "Normal": { "Shark": 1, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Bush Elephant",
+        "variants": {
+          "Mega": { "Shark": 150, "Frost": 0.81 },
+          "Neon": { "Shark": 35, "Frost": 0.19 },
+          "Normal": { "Shark": 7.5, "Frost": 0.04 }
+        }
+      },
+      {
+        "name": "Butter Knife",
+        "variants": {
+          "Normal": { "Shark": 0.5, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Cabbit",
+        "variants": {
+          "Mega": { "Shark": 144, "Frost": 0.77 },
+          "Neon": { "Shark": 43, "Frost": 0.23 },
+          "Normal": { "Shark": 14.75, "Frost": 0.08 }
+        }
+      },
+      {
+        "name": "Candy Hare",
+        "variants": {
+          "Mega": { "Shark": 52, "Frost": 0.28 },
+          "Neon": { "Shark": 11.5, "Frost": 0.06 },
+          "Normal": { "Shark": 1.5, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Capricorn",
+        "variants": {
+          "Mega": { "Shark": 42, "Frost": 0.23 },
+          "Neon": { "Shark": 9, "Frost": 0.05 }
+        }
+      },
+      {
+        "name": "Cheetah",
+        "variants": {
+          "Mega": { "Shark": 36, "Frost": 0.19 },
+          "Neon": { "Shark": 8, "Frost": 0.04 },
+          "Normal": { "Shark": 1, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Clover Cow",
+        "variants": {
+          "Mega": { "Shark": 8.5, "Frost": 0.05 },
+          "Neon": { "Shark": 1.5, "Frost": 0.01 },
+          "Normal": { "Shark": 0.08, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Cow",
+        "variants": {
+          "Mega": { "Shark": 213, "Frost": 1.15 },
+          "Neon": { "Shark": 59.5, "Frost": 0.32 },
+          "Normal": { "Shark": 26.5, "Frost": 0.14 }
+        }
+      },
+      {
+        "name": "Crocodile",
+        "variants": {
+          "Mega": { "Shark": 160, "Frost": 0.86 },
+          "Neon": { "Shark": 43, "Frost": 0.23 },
+          "Normal": { "Shark": 13, "Frost": 0.07 }
+        }
+      },
+      {
+        "name": "Crow",
+        "variants": {
+          "Mega": { "Shark": 775, "Frost": 4.17 },
+          "Neon": { "Shark": 256, "Frost": 1.38 },
+          "Normal": { "Shark": 103.5, "Frost": 0.56 }
+        }
+      },
+      {
+        "name": "Cryptid",
+        "variants": {
+          "Mega": { "Shark": 390, "Frost": 2.1 },
+          "Neon": { "Shark": 110, "Frost": 0.59 },
+          "Normal": { "Shark": 34.5, "Frost": 0.19 }
+        }
+      },
+      {
+        "name": "Cupid Dragon",
+        "variants": {
+          "Normal": { "Shark": 7.75, "Frost": 0.04 }
+        }
+      },
+      {
+        "name": "Dango Penguins",
+        "variants": {
+          "Mega": { "Shark": 145, "Frost": 0.78 },
+          "Neon": { "Shark": 36, "Frost": 0.19 },
+          "Normal": { "Shark": 8, "Frost": 0.04 }
+        }
+      },
+            {
+        "name": "Dragon",
+        "variants": {
+          "Mega": { "Shark": 16, "Frost": 0.09 },
+          "Neon": { "Shark": 4.5, "Frost": 0.02 },
+          "Normal": { "Shark": 0.5, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Dragonfruit Fox",
+        "variants": {
+          "Mega": { "Shark": 165, "Frost": 0.89 },
+          "Neon": { "Shark": 39.5, "Frost": 0.21 },
+          "Normal": { "Shark": 9, "Frost": 0.05 }
+        }
+      },
+      {
+        "name": "Fleur De Ice",
+        "variants": {
+          "Mega": { "Shark": 22, "Frost": 0.12 },
+          "Neon": { "Shark": 5.75, "Frost": 0.03 },
+          "Normal": { "Shark": 0.65, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Flaming Fox",
+        "variants": {
+          "Mega": { "Shark": 59, "Frost": 0.32 },
+          "Neon": { "Shark": 14, "Frost": 0.08 },
+          "Normal": { "Shark": 2.5, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Frost Dragon",
+        "variants": {
+          "Mega": { "Shark": 1060, "Frost": 5.7 },
+          "Neon": { "Shark": 391, "Frost": 2.1 },
+          "Normal": { "Shark": 186, "Frost": 1 }
+        }
+      },
+      {
+        "name": "Frost Fury",
+        "variants": {
+          "Mega": { "Shark": 62, "Frost": 0.33 },
+          "Neon": { "Shark": 15, "Frost": 0.08 },
+          "Normal": { "Shark": 5.25, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Gargoyle",
+        "variants": {
+          "Mega": { "Shark": 26, "Frost": 0.14 },
+          "Neon": { "Shark": 6.75, "Frost": 0.04 },
+          "Normal": { "Shark": 0.8, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Giant Panda",
+        "variants": {
+          "Mega": { "Shark": 620, "Frost": 3.33 },
+          "Neon": { "Shark": 150, "Frost": 0.81 },
+          "Normal": { "Shark": 35, "Frost": 0.19 }
+        }
+      },
+      {
+        "name": "Giraffe",
+        "variants": {
+          "Mega": { "Shark": 1945, "Frost": 10.46 },
+          "Neon": { "Shark": 583, "Frost": 3.13 },
+          "Normal": { "Shark": 240, "Frost": 1.29 }
+        }
+      },
+      {
+        "name": "Golden Rat",
+        "variants": {
+          "Mega": { "Shark": 28, "Frost": 0.15 },
+          "Neon": { "Shark": 7.25, "Frost": 0.04 },
+          "Normal": { "Shark": 1, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Great Pyrenees",
+        "variants": {
+          "Mega": { "Shark": 18, "Frost": 0.1 },
+          "Neon": { "Shark": 4.5, "Frost": 0.02 },
+          "Normal": { "Shark": 0.65, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Grim Dragon",
+        "variants": {
+          "Mega": { "Shark": 82, "Frost": 0.44 },
+          "Neon": { "Shark": 21, "Frost": 0.11 },
+          "Normal": { "Shark": 4.25, "Frost": 0.02 }
+        }
+      },
+      {
+        "name": "Halo",
+        "variants": {
+          "Normal": { "Shark": 24, "Frost": 0.13 }
+        }
+      },
+      {
+        "name": "Husky",
+        "variants": {
+          "Mega": { "Shark": 48, "Frost": 0.26 },
+          "Neon": { "Shark": 11, "Frost": 0.06 },
+          "Normal": { "Shark": 2, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Ice Cream Cone Hat",
+        "variants": {
+          "Normal": { "Shark": 7, "Frost": 0.04 }
+        }
+      },
+      {
+        "name": "Irish Water Spaniel",
+        "variants": {
+          "Mega": { "Shark": 184, "Frost": 0.99 },
+          "Neon": { "Shark": 43, "Frost": 0.23 },
+          "Normal": { "Shark": 9.5, "Frost": 0.05 }
+        }
+      },
+      {
+        "name": "Kangaroo",
+        "variants": {
+          "Mega": { "Shark": 142, "Frost": 0.76 },
+          "Neon": { "Shark": 36.5, "Frost": 0.2 },
+          "Normal": { "Shark": 17, "Frost": 0.09 }
+        }
+      },
+      {
+        "name": "Kitty Bat",
+        "variants": {
+          "Mega": { "Shark": 20, "Frost": 0.11 },
+          "Neon": { "Shark": 4.75, "Frost": 0.03 },
+          "Normal": { "Shark": 0.55, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Lamb",
+        "variants": {
+          "Mega": { "Shark": 42, "Frost": 0.23 },
+          "Neon": { "Shark": 10.5, "Frost": 0.06 },
+          "Normal": { "Shark": 1.5, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Leopard Cat",
+        "variants": {
+          "Mega": { "Shark": 12, "Frost": 0.06 },
+          "Neon": { "Shark": 3, "Frost": 0.02 },
+          "Normal": { "Shark": 0.35, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Mermicorn",
+        "variants": {
+          "Mega": { "Shark": 204, "Frost": 1.1 },
+          "Neon": { "Shark": 48, "Frost": 0.26 },
+          "Normal": { "Shark": 11, "Frost": 0.06 }
+        }
+      },
+      {
+        "name": "Monocycle",
+        "variants": {
+          "Normal": { "Shark": 1.75, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Munchkin Cat",
+        "variants": {
+          "Mega": { "Shark": 52, "Frost": 0.28 },
+          "Neon": { "Shark": 12, "Frost": 0.06 },
+          "Normal": { "Shark": 2.5, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Owlbear",
+        "variants": {
+          "Mega": { "Shark": 125, "Frost": 0.67 },
+          "Neon": { "Shark": 30, "Frost": 0.16 },
+          "Normal": { "Shark": 6.5, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Parrot",
+        "variants": {
+          "Mega": { "Shark": 825, "Frost": 4.44 },
+          "Neon": { "Shark": 266, "Frost": 1.43 },
+          "Normal": { "Shark": 122.5, "Frost": 0.66 }
+        }
+      },
+      {
+        "name": "Pig",
+        "variants": {
+          "Mega": { "Shark": 73, "Frost": 0.39 },
+          "Neon": { "Shark": 18, "Frost": 0.1 },
+          "Normal": { "Shark": 6.75, "Frost": 0.04 }
+        }
+      },
+      {
+        "name": "Pineapple Owl",
+        "variants": {
+          "Mega": { "Shark": 124, "Frost": 0.67 },
+          "Neon": { "Shark": 28.5, "Frost": 0.15 },
+          "Normal": { "Shark": 6, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Polar Bear",
+        "variants": {
+          "Mega": { "Shark": 74, "Frost": 0.4 },
+          "Neon": { "Shark": 18, "Frost": 0.1 },
+          "Normal": { "Shark": 4.25, "Frost": 0.02 }
+        }
+      },
+      {
+        "name": "Puffin",
+        "variants": {
+          "Mega": { "Shark": 82, "Frost": 0.44 },
+          "Neon": { "Shark": 21, "Frost": 0.11 },
+          "Normal": { "Shark": 4.25, "Frost": 0.02 }
+        }
+      },
+      {
+        "name": "Rain Cloud Hat",
+        "variants": {
+          "Normal": { "Shark": 14, "Frost": 0.08 }
+        }
+      },
+      {
+        "name": "Rainbow Maker",
+        "variants": {
+          "Normal": { "Shark": 49, "Frost": 0.27 }
+        }
+      },
+      {
+        "name": "Ringmaster Gibbon",
+        "variants": {
+          "Mega": { "Shark": 8.5, "Frost": 0.05 },
+          "Neon": { "Shark": 2, "Frost": 0.01 },
+          "Normal": { "Shark": 0.17, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Rose Dragon",
+        "variants": {
+          "Mega": { "Shark": 162, "Frost": 0.87 },
+          "Neon": { "Shark": 39, "Frost": 0.21 },
+          "Normal": { "Shark": 8.5, "Frost": 0.05 }
+        }
+      },
+      {
+        "name": "Scarebear",
+        "variants": {
+          "Mega": { "Shark": 21, "Frost": 0.11 },
+          "Neon": { "Shark": 5.5, "Frost": 0.03 },
+          "Normal": { "Shark": 0.6, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Scarecrow Cat",
+        "variants": {
+          "Mega": { "Shark": 14, "Frost": 0.08 },
+          "Neon": { "Shark": 3.5, "Frost": 0.02 },
+          "Normal": { "Shark": 0.36, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Shark Puppy",
+        "variants": {
+          "Mega": { "Shark": 121, "Frost": 0.65 },
+          "Neon": { "Shark": 28, "Frost": 0.15 },
+          "Normal": { "Shark": 5.75, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Snow Monkey",
+        "variants": {
+          "Mega": { "Shark": 31, "Frost": 0.17 },
+          "Neon": { "Shark": 7, "Frost": 0.04 },
+          "Normal": { "Shark": 1, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Spinosaurus",
+        "variants": {
+          "Mega": { "Shark": 30, "Frost": 0.16 },
+          "Neon": { "Shark": 7, "Frost": 0.04 },
+          "Normal": { "Shark": 0.85, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Spring Bunny Hood",
+        "variants": {
+          "Normal": { "Shark": 5, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Starfish",
+        "variants": {
+          "Mega": { "Shark": 11, "Frost": 0.06 },
+          "Neon": { "Shark": 2.25, "Frost": 0.01 },
+          "Normal": { "Shark": 0.23, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Strawberry Shortcake Bat Dragon",
+        "variants": {
+          "Mega": { "Shark": 206, "Frost": 1.11 },
+          "Neon": { "Shark": 63, "Frost": 0.34 },
+          "Normal": { "Shark": 23.25, "Frost": 0.12 }
+        }
+      },
+      {
+        "name": "Sugar Glider",
+        "variants": {
+          "Mega": { "Shark": 210, "Frost": 1.13 },
+          "Neon": { "Shark": 50, "Frost": 0.27 },
+          "Normal": { "Shark": 12, "Frost": 0.06 }
+        }
+      },
+      {
+        "name": "Swordfish",
+        "variants": {
+          "Mega": { "Shark": 5.25, "Frost": 0.03 },
+          "Neon": { "Shark": 1.85, "Frost": 0 },
+          "Normal": { "Shark": 0.13, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Tiny Wings",
+        "variants": {
+          "Normal": { "Shark": 6, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Toaster Hat",
+        "variants": {
+          "Normal": { "Shark": 8.5, "Frost": 0.05 }
+        }
+      },
+      {
+        "name": "Toy Poodle",
+        "variants": {
+          "Mega": { "Shark": 8.25, "Frost": 0.04 },
+          "Neon": { "Shark": 2, "Frost": 0.01 },
+          "Normal": { "Shark": 0.15, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Turtle",
+        "variants": {
+          "Mega": { "Shark": 129, "Frost": 0.69 },
+          "Neon": { "Shark": 49, "Frost": 0.26 },
+          "Normal": { "Shark": 23.25, "Frost": 0.12 }
+        }
+      },
+      {
+        "name": "Unicorn Backpack",
+        "variants": {
+          "Normal": { "Shark": 6, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "Unicorn Horn",
+        "variants": {
+          "Normal": { "Shark": 17, "Frost": 0.09 }
+        }
+      },
+      {
+        "name": "Unicorn",
+        "variants": {
+          "Mega": { "Shark": 42, "Frost": 0.23 },
+          "Neon": { "Shark": 14, "Frost": 0.08 },
+          "Normal": { "Shark": 2.5, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Urchin",
+        "variants": {
+          "Mega": { "Shark": 3.5, "Frost": 0.02 },
+          "Neon": { "Shark": 0.8, "Frost": 0 },
+          "Normal": { "Shark": 0.05, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Vampire Dragon",
+        "variants": {
+          "Mega": { "Shark": 108, "Frost": 0.58 },
+          "Neon": { "Shark": 25, "Frost": 0.13 },
+          "Normal": { "Shark": 5, "Frost": 0.03 }
+        }
+      },
+      {
+        "name": "White Sand Dollar",
+        "variants": {
+          "Mega": { "Shark": 35, "Frost": 0.19 },
+          "Neon": { "Shark": 7.5, "Frost": 0.04 },
+          "Normal": { "Shark": 1, "Frost": 0.01 }
+        }
+      },
+      {
+        "name": "Wolf",
+        "variants": {
+          "Mega": { "Shark": 9, "Frost": 0.05 },
+          "Neon": { "Shark": 2, "Frost": 0.01 },
+          "Normal": { "Shark": 0.35, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Woodpecker",
+        "variants": {
+          "Mega": { "Shark": 3.75, "Frost": 0.02 },
+          "Neon": { "Shark": 1.15, "Frost": 0.01 },
+          "Normal": { "Shark": 0.06, "Frost": 0 }
+        }
+      },
+      {
+        "name": "Zombie Chick",
+        "variants": {
+          "Mega": { "Shark": 3.75, "Frost": 0.02 },
+          "Neon": { "Shark": 1.15, "Frost": 0.01 },
+          "Normal": { "Shark": 0.05, "Frost": 0 }
+        }
+      }
+    ]
+  }
+}
